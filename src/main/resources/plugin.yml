@@ -1,0 +1,16 @@
+name: SimpleEconomyBuyer
+version: 1.0
+main: com.example.economy.SimpleEconomyBuyer
+api-version: '1.21'
+depend: [Vault]
+
+commands:
+  bal:
+    description: Показать баланс
+    usage: /bal
+  b:
+    description: Открыть скупщика или продать всё
+    usage: /b [sell|top]
+  blevel:
+    description: Показать уровень скупщика
+    usage: /blevel
