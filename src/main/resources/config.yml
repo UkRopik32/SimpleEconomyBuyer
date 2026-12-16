@@ -1,0 +1,24 @@
+categories:
+  ores:
+    name: "§bРуды и слитки"
+    icon: IRON_INGOT
+    materials:
+      IRON_INGOT: 5.0
+      GOLD_INGOT: 8.0
+      DIAMOND: 50.0
+      EMERALD: 75.0
+  blocks:
+    name: "§7Блоки"
+    icon: COBBLESTONE
+    materials:
+      COBBLESTONE: 0.5
+      DIRT: 0.1
+
+dynamic:
+  threshold: 1000
+  min-multiplier: 0.2
+
+leveling:
+  xp-base: 1000
+  multiplier-per-level: 0.05
+  xp-per-coin: 1.0
